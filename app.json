@@ -1,0 +1,55 @@
+{
+  "expo": {
+    "name": "MEbelON",
+    "slug": "mebelon",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "mebelon",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "description": "MEbelON — экосистема мебели: каталог, конструктор, расчёт стоимости и CRM мастерской.",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "tj.mebelon.app",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "tj.mebelon.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#F3EFE8",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "name": "MEbelON",
+      "shortName": "MEbelON",
+      "themeColor": "#F3EFE8",
+      "backgroundColor": "#F3EFE8",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-image",
+      "expo-sharing",
+      "expo-status-bar",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "MEbelON использует фото, чтобы прикрепить референс к заявке или загрузить изображение товара.",
+          "cameraPermission": false,
+          "microphonePermission": false
+        }
+      ]
+    ]
+  }
+}
